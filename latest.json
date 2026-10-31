@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "version": "1.1.2",
+  "version": "1.1.3",
   "mandatory": false,
-  "notes": "VoxSwell 1.1.2\n- Remembers your plugin window size when reopened and saved with a project.\n- Smaller interface sizing, down to 60%.\n- New Clean Vocal Swell initial preset: gentle low cut, brighter tone and wider stereo.\n- Classic Swell and existing saved settings retain their original sound.",
+  "notes": "VoxSwell 1.1.3\n- Your activation is no longer removed when the license server is busy: VoxSwell simply checks again a minute later.\n- A captured vocal stays in your project while the license is being checked, and is ready again as soon as it is.\n- If your computer's date or time is wrong, VoxSwell now says so instead of asking you to activate again.\n- Stronger protection of the license check.",
   "platforms": {
     "windows": {
-      "url": "https://github.com/Vox-Swell/voxswell-updates/releases/download/v1.1.2/VoxSwell-SwellAudio-1.1.2-Windows-x64-Setup.exe",
-      "size": 4414146,
-      "sha256": "4941f18642db9bd78c85c94e69e77683840518336713068cac8c9f4101c7f7e4"
+      "url": "https://github.com/Vox-Swell/voxswell-updates/releases/download/v1.1.3/VoxSwell-SwellAudio-1.1.3-Windows-x64-Setup.exe",
+      "size": 4414977,
+      "sha256": "4cfe88e15a29ebf0261734a4685174c1dfb3f2543b9ef79214e41d05532e7912"
     },
     "macos": {
-      "url": "https://github.com/Vox-Swell/voxswell-updates/releases/download/v1.1.2/VoxSwell-SwellAudio-1.1.2-macOS-universal.pkg",
-      "size": 6712346,
-      "sha256": "bbed8942e31f074b2d1a09384bf1aa4d075e9bb6615aa2659e47d1b19161d4de",
+      "url": "https://github.com/Vox-Swell/voxswell-updates/releases/download/v1.1.3/VoxSwell-SwellAudio-1.1.3-macOS-universal.pkg",
+      "size": 6229623,
+      "sha256": "b2ac4c9def8da684673d253dceedc0d947f0cacde949f719986aac896402b52e",
       "architectures": [
         "arm64",
         "x86_64"
