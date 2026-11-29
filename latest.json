@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "version": "1.1.3",
+  "version": "1.2.0",
   "mandatory": false,
-  "notes": "VoxSwell 1.1.3\n- Your activation is no longer removed when the license server is busy: VoxSwell simply checks again a minute later.\n- A captured vocal stays in your project while the license is being checked, and is ready again as soon as it is.\n- If your computer's date or time is wrong, VoxSwell now says so instead of asking you to activate again.\n- Stronger protection of the license check.",
+  "notes": "VoxSwell 1.2.0\n- New Stutter Engine tab (Vocal, Swell & Hybrid modes, 1/4-1/32 + Dotted/Triplet, Accelerate ramp, Gate, Pitch Ramp, SVF Filter Sweep, Ping-Pong Pan, Volume Crescendo).\n- New HD Lush DSP engine: 8x8 Modulated Hadamard FDN Reverb with 4-stage Input Diffuser, +1/-1 Octave Shimmer/Sub, Pre-Reverb De-Esser, 3-Voice Quadrature Stereo Chorus, 4x Oversampled Phone Saturation, Windowed-Sinc Resampling, End-Aligned Tremolo, and 24-bit TPDF Dither.\n- Selectable Output Ceiling (-12 / -6 / -3 dBFS), live purple Preview Playhead, smooth stop de-click, and Drag & Drop WAV/Audio Import.\n- Full bit-exact compatibility with 1.0/1.1 projects via Classic engine mode.",
   "platforms": {
     "windows": {
-      "url": "https://github.com/Vox-Swell/voxswell-updates/releases/download/v1.1.3/VoxSwell-SwellAudio-1.1.3-Windows-x64-Setup.exe",
-      "size": 4414977,
-      "sha256": "4cfe88e15a29ebf0261734a4685174c1dfb3f2543b9ef79214e41d05532e7912"
+      "url": "https://github.com/Vox-Swell/voxswell-updates/releases/download/v1.2.0/VoxSwell-SwellAudio-1.2.0-Windows-x64-Setup.exe",
+      "size": 4692489,
+      "sha256": "a2c916e7cc314cc20f9246de337ac964d6f49204e31c3d50424ec1c398c2a15c"
     },
     "macos": {
-      "url": "https://github.com/Vox-Swell/voxswell-updates/releases/download/v1.1.3/VoxSwell-SwellAudio-1.1.3-macOS-universal.pkg",
-      "size": 6229623,
-      "sha256": "b2ac4c9def8da684673d253dceedc0d947f0cacde949f719986aac896402b52e",
+      "url": "https://github.com/Vox-Swell/voxswell-updates/releases/download/v1.2.0/VoxSwell-SwellAudio-1.2.0-macOS-universal.pkg",
+      "size": 13100093,
+      "sha256": "5beb13f9bac223933b661365ef7d31e6ffb24c839ad016747c4f1ae59dbf41cd",
       "architectures": [
         "arm64",
         "x86_64"
