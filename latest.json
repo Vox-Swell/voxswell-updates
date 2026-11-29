@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "version": "1.2.0",
+  "version": "1.2.1",
   "mandatory": false,
-  "notes": "VoxSwell 1.2.0\n- New Stutter Engine tab (Vocal, Swell & Hybrid modes, 1/4-1/32 + Dotted/Triplet, Accelerate ramp, Gate, Pitch Ramp, SVF Filter Sweep, Ping-Pong Pan, Volume Crescendo).\n- New HD Lush DSP engine: 8x8 Modulated Hadamard FDN Reverb with 4-stage Input Diffuser, +1/-1 Octave Shimmer/Sub, Pre-Reverb De-Esser, 3-Voice Quadrature Stereo Chorus, 4x Oversampled Phone Saturation, Windowed-Sinc Resampling, End-Aligned Tremolo, and 24-bit TPDF Dither.\n- Selectable Output Ceiling (-12 / -6 / -3 dBFS), live purple Preview Playhead, smooth stop de-click, and Drag & Drop WAV/Audio Import.\n- Full bit-exact compatibility with 1.0/1.1 projects via Classic engine mode.",
+  "notes": "VoxSwell 1.2.1\n- Redesigned Rap/Trap Stutter Engine: surgical Repeat counts (1, 2, 3, 4, 6, 8 hits or full BAR), instant + WORD toggle so stutters flow seamlessly into the dry vocal, and REV+VOX mode (reverse reverb swell climaxing directly into vocal stutters).\n- New Drill (3-3-2) and Bounce rhythmic grooves, grid-locked Accelerate, breath-proof smart RMS vocal onset detection, Room Glue ambience knob, and full Phone / Chorus / Tone / De-Ess FX processing on stutter slices.\n- 6 new modern rap/trap factory presets (Rap 2x Stutter, Drill 3-3-2 Chop, Rev + Stutter Drop, Phone Rap Intro, 8x Trap Roll, EDM Stutter Riser) plus L/R pan & WORD markers on the waveform.\n- Studio DSP upgrades: forward-time phase-coherent LR4 De-Esser, 4-head staggered Shimmer, warmer FDN low-end retention, DC-free 4x Phone saturation, and click-free live LOOP refresh.\n- FL Studio & UI fixes: no Spacebar focus stealing in the Stutter tab, double-click value typing on all Stutter knobs, live DAW BPM sync for WAV drag-and-drop, RAW live playhead, and cleaner VST3 teardown.",
   "platforms": {
     "windows": {
-      "url": "https://github.com/Vox-Swell/voxswell-updates/releases/download/v1.2.0/VoxSwell-SwellAudio-1.2.0-Windows-x64-Setup.exe",
-      "size": 4692489,
-      "sha256": "a2c916e7cc314cc20f9246de337ac964d6f49204e31c3d50424ec1c398c2a15c"
+      "url": "https://github.com/Vox-Swell/voxswell-updates/releases/download/v1.2.1/VoxSwell-SwellAudio-1.2.1-Windows-x64-Setup.exe",
+      "size": 4705397,
+      "sha256": "a4125789605eec089b81ad84a816d0115c42284bf1bd0acbb14249247096c9c2"
     },
     "macos": {
-      "url": "https://github.com/Vox-Swell/voxswell-updates/releases/download/v1.2.0/VoxSwell-SwellAudio-1.2.0-macOS-universal.pkg",
-      "size": 13100093,
-      "sha256": "5beb13f9bac223933b661365ef7d31e6ffb24c839ad016747c4f1ae59dbf41cd",
+      "url": "https://github.com/Vox-Swell/voxswell-updates/releases/download/v1.2.1/VoxSwell-SwellAudio-1.2.1-macOS-universal.pkg",
+      "size": 13182010,
+      "sha256": "b7d1f9dc9025e27e89b9bd3618b19f00286dcd3542aab6cf45d3d8ae6768dbc2",
       "architectures": [
         "arm64",
         "x86_64"
