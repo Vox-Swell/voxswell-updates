@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "version": "1.2.2",
+  "version": "1.2.3",
   "mandatory": false,
-  "notes": "VoxSwell 1.2.2\n- Pixel Arcade UI Redesign: brand-new SwellAudio family aesthetic matching MixSwell, featuring crisp 5x7 pixel typography, stepped arcade frames, CRT dot-matrix/scanline waveform display, shaded & brushed-metal pixel knobs, and the pixel S-wave brand mark.\n- 5 Built-in Switchable Themes: click the header theme badge (left-click next, right-click previous) to switch live between NEW YEAR (* XMAS), CLASSIC, SAKURA CAT (* CAT), VELVET ROSE (* ROSE), and MIDNIGHT GOLD (* GOLD), automatically saved across sessions and synced across plugin instances.\n- Holiday Edition Default: launches in the festive NEW YEAR (* XMAS) winter theme with fairy lights, falling snowflakes, and crimson-and-gold neon accents.\n- Full Compatibility: zero changes to DSP, factory presets, automation parameters, or existing DAW project recall.",
+  "notes": "VoxSwell 1.2.3\n- Fixed Phone (Low Cut / High Cut) and Tremolo (Mix) horizontal slider bars so the neon progress bar and thumb track the live value accurately while dragging, with clear lit/unlit pixel segments and hover/drag highlight.\n- Changed default Settings Stereo Width on new inserts (Clean Vocal Swell) from 125% to 100% (Normal).\n- Pixel UI polish: sharper custom pixel icons for Loop, Settings gear, and Power switches, plus a fully opaque License panel backdrop with zero ghost bleed-through.",
   "platforms": {
     "windows": {
-      "url": "https://github.com/Vox-Swell/voxswell-updates/releases/download/v1.2.2/VoxSwell-SwellAudio-1.2.2-Windows-x64-Setup.exe",
-      "size": 4720145,
-      "sha256": "32b50817724a585e0a25f9e96b68cd89f4dee153acb05ba327c77035686b10c6"
+      "url": "https://github.com/Vox-Swell/voxswell-updates/releases/download/v1.2.3/VoxSwell-SwellAudio-1.2.3-Windows-x64-Setup.exe",
+      "size": 4721658,
+      "sha256": "f3893853030cadda8c8c68b807e4363ebd27802643033bf6a55f9e909719e802"
     },
     "macos": {
-      "url": "https://github.com/Vox-Swell/voxswell-updates/releases/download/v1.2.2/VoxSwell-SwellAudio-1.2.2-macOS-universal.pkg",
-      "size": 13283089,
-      "sha256": "43ad4ba284682a16c62e2b461108de4b834a7448131b7a1c4bd0d57d1615afa3",
+      "url": "https://github.com/Vox-Swell/voxswell-updates/releases/download/v1.2.3/VoxSwell-SwellAudio-1.2.3-macOS-universal.pkg",
+      "size": 13288272,
+      "sha256": "be2b46359d0c7f452fc8cd34387fa2e1aec422e4eed555e308e0dee53761d01b",
       "architectures": [
         "arm64",
         "x86_64"
