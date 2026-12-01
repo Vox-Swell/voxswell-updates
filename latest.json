@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "version": "1.2.1",
+  "version": "1.2.2",
   "mandatory": false,
-  "notes": "VoxSwell 1.2.1\n- Redesigned Rap/Trap Stutter Engine: surgical Repeat counts (1, 2, 3, 4, 6, 8 hits or full BAR), instant + WORD toggle so stutters flow seamlessly into the dry vocal, and REV+VOX mode (reverse reverb swell climaxing directly into vocal stutters).\n- New Drill (3-3-2) and Bounce rhythmic grooves, grid-locked Accelerate, breath-proof smart RMS vocal onset detection, Room Glue ambience knob, and full Phone / Chorus / Tone / De-Ess FX processing on stutter slices.\n- 6 new modern rap/trap factory presets (Rap 2x Stutter, Drill 3-3-2 Chop, Rev + Stutter Drop, Phone Rap Intro, 8x Trap Roll, EDM Stutter Riser) plus L/R pan & WORD markers on the waveform.\n- Studio DSP upgrades: forward-time phase-coherent LR4 De-Esser, 4-head staggered Shimmer, warmer FDN low-end retention, DC-free 4x Phone saturation, and click-free live LOOP refresh.\n- FL Studio & UI fixes: no Spacebar focus stealing in the Stutter tab, double-click value typing on all Stutter knobs, live DAW BPM sync for WAV drag-and-drop, RAW live playhead, and cleaner VST3 teardown.",
+  "notes": "VoxSwell 1.2.2\n- Pixel Arcade UI Redesign: brand-new SwellAudio family aesthetic matching MixSwell, featuring crisp 5x7 pixel typography, stepped arcade frames, CRT dot-matrix/scanline waveform display, shaded & brushed-metal pixel knobs, and the pixel S-wave brand mark.\n- 5 Built-in Switchable Themes: click the header theme badge (left-click next, right-click previous) to switch live between NEW YEAR (* XMAS), CLASSIC, SAKURA CAT (* CAT), VELVET ROSE (* ROSE), and MIDNIGHT GOLD (* GOLD), automatically saved across sessions and synced across plugin instances.\n- Holiday Edition Default: launches in the festive NEW YEAR (* XMAS) winter theme with fairy lights, falling snowflakes, and crimson-and-gold neon accents.\n- Full Compatibility: zero changes to DSP, factory presets, automation parameters, or existing DAW project recall.",
   "platforms": {
     "windows": {
-      "url": "https://github.com/Vox-Swell/voxswell-updates/releases/download/v1.2.1/VoxSwell-SwellAudio-1.2.1-Windows-x64-Setup.exe",
-      "size": 4705397,
-      "sha256": "a4125789605eec089b81ad84a816d0115c42284bf1bd0acbb14249247096c9c2"
+      "url": "https://github.com/Vox-Swell/voxswell-updates/releases/download/v1.2.2/VoxSwell-SwellAudio-1.2.2-Windows-x64-Setup.exe",
+      "size": 4720145,
+      "sha256": "32b50817724a585e0a25f9e96b68cd89f4dee153acb05ba327c77035686b10c6"
     },
     "macos": {
-      "url": "https://github.com/Vox-Swell/voxswell-updates/releases/download/v1.2.1/VoxSwell-SwellAudio-1.2.1-macOS-universal.pkg",
-      "size": 13182010,
-      "sha256": "b7d1f9dc9025e27e89b9bd3618b19f00286dcd3542aab6cf45d3d8ae6768dbc2",
+      "url": "https://github.com/Vox-Swell/voxswell-updates/releases/download/v1.2.2/VoxSwell-SwellAudio-1.2.2-macOS-universal.pkg",
+      "size": 13283089,
+      "sha256": "43ad4ba284682a16c62e2b461108de4b834a7448131b7a1c4bd0d57d1615afa3",
       "architectures": [
         "arm64",
         "x86_64"
