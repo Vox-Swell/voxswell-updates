@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "version": "1.2.3",
+  "version": "1.2.4",
   "mandatory": false,
-  "notes": "VoxSwell 1.2.3\n- Fixed Phone (Low Cut / High Cut) and Tremolo (Mix) horizontal slider bars so the neon progress bar and thumb track the live value accurately while dragging, with clear lit/unlit pixel segments and hover/drag highlight.\n- Changed default Settings Stereo Width on new inserts (Clean Vocal Swell) from 125% to 100% (Normal).\n- Pixel UI polish: sharper custom pixel icons for Loop, Settings gear, and Power switches, plus a fully opaque License panel backdrop with zero ghost bleed-through.",
+  "notes": "VoxSwell 1.2.4\n- Restored Original Classic Reverb DSP: completely removed the 1.2 FDN reverb and brought back the exact original VoxSwell 1.0/1.1.3 reverb engine (plus classic Phone, Chorus, Tremolo, and Stutter Room Glue reverb) across all presets and renders.\n- Automatic Migration: fresh inserts (Clean Vocal Swell) and existing 1.2.0-1.2.3 DAW projects automatically use the restored original reverb sound with full compatibility.\n- Kept all Pixel Arcade UI improvements, 5 switchable themes (* XMAS default), fixed FX sliders, Settings Width 100% default, Stutter Engine tab, and macOS AU support.",
   "platforms": {
     "windows": {
-      "url": "https://github.com/Vox-Swell/voxswell-updates/releases/download/v1.2.3/VoxSwell-SwellAudio-1.2.3-Windows-x64-Setup.exe",
-      "size": 4721658,
-      "sha256": "f3893853030cadda8c8c68b807e4363ebd27802643033bf6a55f9e909719e802"
+      "url": "https://github.com/Vox-Swell/voxswell-updates/releases/download/v1.2.4/VoxSwell-SwellAudio-1.2.4-Windows-x64-Setup.exe",
+      "size": 4675539,
+      "sha256": "75c620e33de6223681dedb4c4891b74c1365d3be25e43987a23441fbcfe13c20"
     },
     "macos": {
-      "url": "https://github.com/Vox-Swell/voxswell-updates/releases/download/v1.2.3/VoxSwell-SwellAudio-1.2.3-macOS-universal.pkg",
-      "size": 13288272,
-      "sha256": "be2b46359d0c7f452fc8cd34387fa2e1aec422e4eed555e308e0dee53761d01b",
+      "url": "https://github.com/Vox-Swell/voxswell-updates/releases/download/v1.2.4/VoxSwell-SwellAudio-1.2.4-macOS-universal.pkg",
+      "size": 13071185,
+      "sha256": "cae10e34897c8e016ad8c5dcd2bc018d697dbf1f8d5870a825c39638ead9b5b9",
       "architectures": [
         "arm64",
         "x86_64"
