@@ -1,18 +1,18 @@
 {
   "schema": 2,
-  "version": "1.2.4",
+  "version": "1.2.5",
   "mandatory": false,
-  "notes": "VoxSwell 1.2.4\n- Restored Original Classic Reverb DSP: completely removed the 1.2 FDN reverb and brought back the exact original VoxSwell 1.0/1.1.3 reverb engine (plus classic Phone, Chorus, Tremolo, and Stutter Room Glue reverb) across all presets and renders.\n- Automatic Migration: fresh inserts (Clean Vocal Swell) and existing 1.2.0-1.2.3 DAW projects automatically use the restored original reverb sound with full compatibility.\n- Kept all Pixel Arcade UI improvements, 5 switchable themes (* XMAS default), fixed FX sliders, Settings Width 100% default, Stutter Engine tab, and macOS AU support.",
+  "notes": "VoxSwell 1.2.5\n- Cleaner Stutter: no click when a slice reaches the end of the capture and no jump on the first SWELL slice.\n- Cleaner sound: band-limited resampling when the capture's sample rate is higher than the project's, and band-limited Stutter pitch-up and Shimmer octave-up, removing metallic aliasing tones.\n- Reliable exports: Save and drag always use the up-to-date render, and 24-bit WAV exports no longer clip loud +WORD renders (only renders that peak above 0 dBFS are lowered, just enough to fit).\n- Projects and import: reopening a project restores the capture's own tempo and metadata, an empty state clears the old capture, import reads the host tempo, and you are told when a file is trimmed to 30 seconds.\n- Preview: when a preview ends on its own it now fades back to the live signal instead of cutting.\n- Compatibility: projects saved with 1.2.4 or earlier keep their exact sound; new inserts use the improved engine. Parameters, presets and automation are unchanged.\n- License: deactivating a computer now tells you when its seat becomes free.",
   "platforms": {
     "windows": {
-      "url": "https://github.com/Vox-Swell/voxswell-updates/releases/download/v1.2.4/VoxSwell-SwellAudio-1.2.4-Windows-x64-Setup.exe",
-      "size": 4675539,
-      "sha256": "75c620e33de6223681dedb4c4891b74c1365d3be25e43987a23441fbcfe13c20"
+      "url": "https://github.com/Vox-Swell/voxswell-updates/releases/download/v1.2.5/VoxSwell-SwellAudio-1.2.5-Windows-x64-Setup.exe",
+      "size": 4682379,
+      "sha256": "6d49b9c881ddd71ef9d9e520e401fb43f06a2f9e8802951ccdec07b50536f480"
     },
     "macos": {
-      "url": "https://github.com/Vox-Swell/voxswell-updates/releases/download/v1.2.4/VoxSwell-SwellAudio-1.2.4-macOS-universal.pkg",
-      "size": 13071185,
-      "sha256": "cae10e34897c8e016ad8c5dcd2bc018d697dbf1f8d5870a825c39638ead9b5b9",
+      "url": "https://github.com/Vox-Swell/voxswell-updates/releases/download/v1.2.5/VoxSwell-SwellAudio-1.2.5-macOS-universal.pkg",
+      "size": 13106419,
+      "sha256": "b6c9902f92897ff7b15ef2645816fcd52f1072565e73abf713f6b1db88fdc36c",
       "architectures": [
         "arm64",
         "x86_64"
